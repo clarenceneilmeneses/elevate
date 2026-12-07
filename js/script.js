@@ -60,6 +60,6 @@ if (contactForm) {
     }
 
     submitButton.disabled = false;
-    submitButton.innerHTML = 'Send inquiry <span>↗</span>';
+    submitButton.innerHTML = 'Send inquiry <span>↗︎</span>';
   });
 }

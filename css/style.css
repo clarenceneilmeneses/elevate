@@ -697,3 +697,6 @@ body{background:#090a09;color:#f2f3ef}
   background-size: cover, auto 78%;
   background-position: center, right 34px center;
 }
+
+/* iPhones: draw arrows and symbols as text in the brand colours, not as emoji */
+body{font-variant-emoji:text}

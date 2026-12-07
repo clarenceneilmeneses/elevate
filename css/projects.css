@@ -942,3 +942,6 @@ body {
   width: 100%;
   height: auto;
 }
+
+/* iPhones: draw arrows and symbols as text in the brand colours, not as emoji */
+body{font-variant-emoji:text}
